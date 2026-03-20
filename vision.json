@@ -1,0 +1,83 @@
+{
+  "meta": {
+    "createdAt": "2026-03-20T12:00:00Z",
+    "updatedAt": "2026-03-20T12:00:00Z",
+    "version": "1.0",
+    "plaidVersion": "1.0"
+  },
+  "creator": {
+    "name": "Eugene Akiwumi",
+    "expertise": "Fine art photography — years of experience in documentary and fine art photography with exhibitions, editorial work, and a strong personal body of work",
+    "background": "Eugene is a fine art photographer whose work explores themes of identity, culture, and urban life through collections like 'Diplomatic Childhood' and 'Urban Narratives.' His photography carries a storytelling sensibility — each image is a narrative, not just a composition. He's built a body of work that deserves a permanent, premium home online where collectors can discover, connect with, and purchase limited edition prints. The build guide he created shows deep intentionality about how the site should work, even though he's relying on AI tools to handle the technical implementation."
+  },
+  "purpose": {
+    "whoYouHelp": "Art collectors and print buyers who actively seek limited edition fine art photography — people who value provenance, narrative, and the story behind each piece. They want to feel a connection to the artist and the work before purchasing.",
+    "problemYouSolve": "Discovering and purchasing fine art photography online is a fragmented, unsatisfying experience. Generic portfolio sites (Squarespace, Format) feel like templates — no story, no provenance, no sense of the artist. Art marketplaces (Saatchi Art, Artsy) dilute the artist's brand in a sea of listings. Collectors end up following artists on Instagram but have no premium, trustworthy place to browse and buy prints directly.",
+    "desiredTransformation": "Collectors discover Eugene's photography through a beautifully crafted website that feels like stepping into a private gallery. They read the stories behind each collection, understand the limited edition nature of each print, and purchase with confidence — knowing they're getting a numbered, museum-quality piece directly from the artist. The experience feels personal, premium, and worth returning to.",
+    "whyYou": "Eugene is the artist — he has the unique vision, the body of work, and the stories behind every photograph. He's already built detailed collections with thematic depth. No one else can tell the story of his work the way he can. His meticulous planning (evidenced by the comprehensive build guide) shows he cares about every detail of the collector experience."
+  },
+  "product": {
+    "name": "Akiwumi Photography",
+    "oneLiner": "A fine art photography portfolio and limited edition print shop where collectors discover the stories behind every photograph.",
+    "howItWorks": "A visitor arrives at the homepage and is immediately drawn in by a hero image from a featured collection. They browse curated collections — each with its own narrative — and click into individual photographs to read the story, see technical details, and discover that limited edition prints are available. When they find a piece that resonates, they select a size, see the edition count (e.g., 7 of 15 remaining), and purchase through a seamless Stripe checkout. Meanwhile, Eugene manages everything from an admin dashboard — uploading photos, writing blog posts, managing orders, and tracking newsletter subscribers.",
+    "keyCapabilities": [
+      "Curated portfolio galleries organized by thematic collections",
+      "Limited edition print e-commerce with size options, edition tracking, and Stripe checkout",
+      "Admin dashboard for managing photos, collections, blog posts, orders, and site settings",
+      "Blog system with SEO optimization for organic discovery",
+      "Newsletter signup and management for building a collector community"
+    ],
+    "platform": "web",
+    "marketDifferentiation": "Unlike generic portfolio templates (Squarespace, Format) that strip away the artist's story, Akiwumi Photography is a bespoke experience where every collection has a narrative, every print has provenance, and the entire site reflects the artist's creative vision. Unlike art marketplaces (Saatchi Art), the collector relationship is direct — no middleman, no brand dilution, no competing listings.",
+    "magicMoment": "A visitor clicks into the 'Diplomatic Childhood' collection, reads the story behind it, discovers a photograph that moves them, sees it's edition 7 of 15 — and realizes they can own a piece of this narrative. They feel the scarcity, the connection to the story, and the trust of buying directly from the artist."
+  },
+  "audience": {
+    "primaryUser": "Alexandra, 42, an interior designer in Brooklyn who collects photography for both her clients' spaces and her own home. She follows several photographers on Instagram but finds the buying experience frustrating — DMs to ask about availability, unclear pricing, no sense of what edition number she'd receive. She wants a gallery-like experience online where she can browse, understand the work, and purchase confidently.",
+    "secondaryUsers": [
+      "Gallery owners and curators looking to discover new talent — they need to see a polished, cohesive portfolio that demonstrates artistic vision and professionalism before reaching out for representation or exhibition opportunities",
+      "Photography enthusiasts and fellow artists who follow Eugene's work on social media — they engage with the blog, subscribe to the newsletter, and may eventually purchase a print to support an artist they admire",
+      "Interior designers and art consultants sourcing unique pieces for clients — they need high-quality images, clear pricing, and easy purchasing for their clients' spaces"
+    ],
+    "currentAlternatives": "Instagram (great for discovery, terrible for purchasing — no e-commerce, no provenance, no story beyond a caption), Squarespace/Format portfolio templates (functional but generic — every photographer looks the same), Saatchi Art and Artsy (marketplace model dilutes the artist's brand and takes a significant commission), direct email/DM sales (manual, unscalable, no professional presentation)",
+    "frustrations": "Current alternatives force a tradeoff: either you get a beautiful portfolio with no e-commerce (templates), or you get e-commerce with no artistry (marketplaces). Instagram has the audience but no purchasing infrastructure. The result is that serious collectors have no single destination where they can discover an artist's full body of work, understand the stories, and purchase limited edition prints in a premium, trustworthy experience."
+  },
+  "business": {
+    "revenueModel": "one-time",
+    "initialGoal": "5-10 print orders within 90 days of launch, generating at least $2,000 in revenue. A fully functional e-commerce flow that feels premium and trustworthy, with the site serving as Eugene's definitive online presence that he can confidently share with collectors, galleries, and press.",
+    "sixMonthVision": "Consistent monthly print sales with a growing collector email list of 500+ subscribers. The blog driving organic traffic for photography-related searches. At least one collection featured in a photography publication or blog. The site established as a credible, permanent home for Eugene's work that elevates his professional reputation.",
+    "constraints": "Primary constraint is the technical learning curve — Eugene is a photographer, not a developer. He's relying on AI coding tools (Cursor) and his detailed build guide to handle implementation. Budget-conscious with free tiers (Supabase, Vercel) and Stripe's pay-per-transaction model. The roadmap needs to be realistic and well-documented so Cursor can execute each phase clearly.",
+    "goToMarket": "SEO-led organic growth: optimize every page, collection, and blog post for search. Write blog content about the photography process, stories behind collections, and fine art print education (what makes a limited edition valuable, how to care for prints, etc.). This positions the site as both a portfolio and a content destination. Complement with existing social media presence pointing to the site as the definitive destination."
+  },
+  "feeling": {
+    "brandPersonality": "A blend of three energies: quiet authority as the foundation (the work speaks first, the design never competes), bold storytelling in the visual experience (every collection feels cinematic and immersive), and approachability in the written voice (the blog and about page feel like a conversation with the artist). Think: a well-curated gallery run by someone you'd actually want to have coffee with.",
+    "visualMood": "Warm and editorial. Earthy, cream-toned backgrounds with textured, almost tactile feel. Serif typography for headings that feels handcrafted and intentional. The aesthetic is closer to a high-end photography magazine than a tech product. Rich warmth without being heavy — the photographs are the focal point, and the design wraps around them like a frame. References: Kinfolk magazine's restraint, the warmth of Cereal magazine, the editorial confidence of Aperture.",
+    "toneOfVoice": "Warm, confident, and storytelling-driven. Writes in first person when sharing the story behind work. Never clinical or pretentious — speaks plainly about the art and the process. Example collection intro: 'This series began during a summer spent in my parents' homeland — the light was different there, and so was I.' Example error: 'Something went wrong with your order. Let me help sort it out — reach out at hello@akiwumiphoto.com.' Example CTA: 'Own this print — edition of 15.'",
+    "antiPatterns": "Never feel like an overly corporate gallery — no sterile white walls of empty space that feel intimidating, no pretentious artist statements written in the third person, no 'inquire for pricing' gatekeeping. Never feel like a social media feed — no endless scroll, no likes or comments, no casual energy that cheapens the work. Never feel like a generic template — no stock photography, no default Squarespace layouts, nothing that looks like it could belong to any photographer."
+  },
+  "techStack": {
+    "appType": "web",
+    "frontend": {
+      "choice": "Next.js 14 (App Router) + Tailwind CSS",
+      "rationale": "Already specified in the build guide. Next.js provides excellent SEO through server-side rendering, image optimization via next/image, and the App Router for modern React patterns. Tailwind CSS for rapid, consistent styling. Deploys seamlessly to Vercel."
+    },
+    "backend": {
+      "choice": "Supabase",
+      "rationale": "Already specified in the build guide. Supabase provides PostgreSQL database, authentication, file storage for images, and row-level security — all in one managed platform with a generous free tier. The database schema is already fully designed."
+    },
+    "database": {
+      "choice": "Supabase PostgreSQL",
+      "rationale": "Already specified in the build guide with a comprehensive schema including tables for profiles, collections, photos, blog posts, orders, newsletter subscribers, contact submissions, and site settings — complete with RLS policies, indexes, and triggers."
+    },
+    "auth": {
+      "choice": "Supabase Auth",
+      "rationale": "Already specified in the build guide. Admin-only authentication using Supabase Auth with role-based access (admin role in profiles table). No public user accounts needed — auth is solely for the admin dashboard."
+    },
+    "payments": {
+      "choice": "Stripe",
+      "rationale": "Already specified in the build guide. Stripe Checkout for secure payment processing, webhooks for order fulfillment, and test mode for development. Pay-per-transaction model means zero cost until sales happen."
+    }
+  },
+  "tooling": {
+    "codingAgent": "cursor"
+  }
+}
